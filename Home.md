@@ -6,4 +6,3 @@ For a brief overview please check out the [README.md](https://github.com/StuBITt
 * Stopwatch
 * Timer
 * Channel selector
-* Connection status
