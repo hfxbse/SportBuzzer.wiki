@@ -1,8 +1,10 @@
 # SportBuzzer
-For a brief overview please check out the [README.md](https://github.com/StuBITtv/SportBuzzer/tree/master#sportbuzzer) file.
+## Table of contents
 
-## Usage
+[Brief overview](https://github.com/StuBITtv/SportBuzzer/tree/master#sportbuzzer)
+
+### Usage
 * [Menu](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Menu)
-* Stopwatch
+* [Stopwatch](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Stopwatch)
 * Timer
 * Channel selector
