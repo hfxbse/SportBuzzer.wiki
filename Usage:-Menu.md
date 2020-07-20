@@ -8,5 +8,5 @@ Main menu of the buzzer, used to change between time measurement modes, and to o
 * **Select the previous entry:**
   Press the previous button. Will select the last menu entry if the first menu entry is selected.
 
-* **Enter mode:**
+* **Enter a mode:**
   Press the confirm button while the corresponding menu entry is selected.
