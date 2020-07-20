@@ -1,4 +1,4 @@
-## Description
+# Menu
 Main menu of the buzzer, used to change between time measurement modes, and to open the wireless channel settings.
 
 ## Actions
