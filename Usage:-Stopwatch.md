@@ -27,6 +27,6 @@ Used to measure how long it took before the buzzer was pressed again.
   there is only a cancel option, a timer is still running and needs to be stopped before exiting.
 
 ## Limits
-The maximal duration between start and stop of the stopwatch needs to be less than 49 days. **To make sure 
-everything works as expected the buzzers should be powered no more then the maximal expected duration 
+The maximal duration between start and stop of the stopwatch needs to be less than 49 days. To make sure 
+everything works as expected **the buzzers should be powered on no more than the maximal expected duration 
 subtracted from 49 days.** A restarted after 48 days should be sufficient for the most cases.
