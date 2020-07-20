@@ -7,4 +7,3 @@
 * Stopwatch
 * Timer
 * Channel selector
-* Connection status
