@@ -16,7 +16,7 @@ Used to measure how long it took before the buzzer was pressed again.
   stopwatch, as long both buzzers are in the same wireless channel, and the cancel option is shown. 
 
   For the cancel option to show up, the buzzer needs to know that the stopwatch is running, which is not the
-  case when the other buzzer started the timer, but either no wireless connection was established, or the
+  case when the other buzzer started the stopwatch, but either no wireless connection was established, or the
   other buzzer was not within the stopwatch mode.
 
   The cancel option will replace the exit option as long as the stopwatch is running.
