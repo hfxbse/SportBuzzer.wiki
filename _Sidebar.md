@@ -1,8 +1,8 @@
-# Table of contents
+## Table of contents
 
 [Brief overview](https://github.com/StuBITtv/SportBuzzer/tree/master#sportbuzzer)
 
-## Usage
+### Usage
 * [Menu](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Menu)
 * Stopwatch
 * Timer
