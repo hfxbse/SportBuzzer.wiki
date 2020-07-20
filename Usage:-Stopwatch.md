@@ -22,6 +22,6 @@ Used to measure how long it took before the buzzer was pressed again.
   The cancel option will replace the exit option as long as the stopwatch is running.
 
 * **Exit the mode:**
-  Press the confirm button while the stopwatch is not running or the buzzer is not knowing that a stopwatch
+  Press the confirm button while the stopwatch is not running, and the buzzer is not knowing if a stopwatch
   is running on the other buzzer. An option to exit should be shown. If there is only a cancel option, a timer
   is still running and needs to be stopped before exiting.
