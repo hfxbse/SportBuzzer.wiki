@@ -1,4 +1,3 @@
-# SportBuzzer
 For a brief overview please check out the [README.md](https://github.com/StuBITtv/SportBuzzer/tree/master#sportbuzzer) file.
 
 ## Usage
