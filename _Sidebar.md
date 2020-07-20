@@ -4,6 +4,6 @@
 
 ### Usage
 * [Menu](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Menu)
-* Stopwatch
+* [Stopwatch](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Stopwatch)
 * Timer
 * Channel selector
