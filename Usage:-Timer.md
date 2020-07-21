@@ -43,8 +43,9 @@ negative.
   running and needs to be stopped before exiting.
 
 ## Limits
-The maximal time limit you can set is 9 hours, 59 minutes, and 59 seconds. The time limit can only be 
-exceeded by less then 24 days. 
+The maximal time limit you can set is 9 hours, 59 minutes, and 59 seconds via the input. 
+
+The duration between start and stop of the timer only can exceed the time limit by less than 24 days. 
 
 To make sure everything works as expected **the buzzers should be turned 
 on no more than the maximal expected duration subtracted from 49 days**. A restarted after 48 days should 
