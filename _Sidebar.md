@@ -5,5 +5,5 @@
 ### Usage
 * [Menu](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Menu)
 * [Stopwatch](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Stopwatch)
-* Timer
+* [Timer](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Timer)
 * Channel selector
