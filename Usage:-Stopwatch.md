@@ -24,7 +24,7 @@ Used to measure how long it took before the buzzer was pressed again.
 * **Exit the mode:**
   Press the confirm button while the stopwatch is not running, and the buzzer does not know if a stopwatch
   is running on the other buzzer within the same wireless channel. An option to exit should be shown. If 
-  there is only a cancel option, a timer is still running and needs to be stopped before exiting.
+  there is only a cancel option, a stopwatch is still running and needs to be stopped before exiting.
 
 ## Limits
 The maximal duration between start and stop of the stopwatch needs to be less than 49 days. To make sure 
