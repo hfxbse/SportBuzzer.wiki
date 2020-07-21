@@ -43,7 +43,8 @@ negative.
   running and needs to be stopped before exiting.
 
 ## Limits
-The maximal time limit you can set is 9 hours, 59 minutes, and 59 seconds via the input. 
+The maximal time limit you can set is 9 hours, 59 minutes, and 59 seconds due to the input. A time limit less
+than 1 second will automatically set to 1 second. 
 
 The duration between start and stop of the timer only can exceed the time limit by less than 24 days. 
 
