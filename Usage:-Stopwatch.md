@@ -12,8 +12,9 @@ Used to measure how long it took before the buzzer button was pressed again.
   as long both SportBuzzer are in the same wireless channel, and both are within the stopwatch mode.
 
 * **Cancel the stopwatch:** 
-  Press the confirm button while the stopwatch is running. Either buzzer button will cancel the
-  stopwatch, as long both SportBuzzers are in the same wireless channel, and the cancel option is shown. 
+  Press the confirm button while the stopwatch is running. Pressing the confirm button on either SportBuzzer
+  will cancel the stopwatch, as long both SportBuzzers are in the same wireless channel, and the cancel 
+  option is shown. 
 
   For the cancel option to show up, the SportBuzzer needs to know that the stopwatch is running, which is not the
   case when the other SportBuzzer started the stopwatch, but either no wireless connection was established, or the
