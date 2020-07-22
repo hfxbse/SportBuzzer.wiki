@@ -1,5 +1,5 @@
 # Channel selector
-Used to choose the wireless channel for the communication between buzzers.
+Used to choose the wireless channel for the communication between SportBuzzers.
 
 ## Actions
 * **Switching selection between options:** Pressing either the previous button or the next button 
