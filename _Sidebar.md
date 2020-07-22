@@ -7,3 +7,15 @@
 * [Stopwatch](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Stopwatch)
 * [Timer](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Timer)
 * [Channel selector](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Channel-selector)
+
+### Code
+* [`setup`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-setup)
+* [`loop`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-loop)
+* `Connection`
+  * [`checkModuleResult`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Connection::checkModuleResult)
+  * [`testModule`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Connection::testModule)
+  * [`setup`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Connection::setup)
+  * [`handlePingSignals`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Connection::handlePingSignals)
+  * [`drawConnectionStatus`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Connection::drawConnectionStatus)
+
+
