@@ -29,8 +29,8 @@ negative.
 
 * **Change the time limit:** Press the confirm button while the time limit option is selected
   to start editing the first digit of the time limit. To lower the digit press the previous button, 
-  to increase the digit press the next button. To confirm the digit and move to the next one,
-  press the confirm button. The limit will get applied after you confirmed the last digit, or 
+  to increase the digit press the next button. Press the confirm button to confirm the digit 
+  and move to the next one. The limit will get applied after you confirmed the last digit, or 
   when the buzzer gets hit.
 
   The limit will get synchronized with the other buzzer within the same wireless channel when the 
