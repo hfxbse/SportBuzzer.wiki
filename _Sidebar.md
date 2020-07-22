@@ -1,6 +1,6 @@
 ## Table of contents
 
-[Brief overview](https://github.com/StuBITtv/SportBuzzer/tree/master#sportbuzzer)
+[Brief overview and schematics](https://github.com/StuBITtv/SportBuzzer/tree/master#sportbuzzer)
 
 ### Usage
 * [Menu](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Menu)
