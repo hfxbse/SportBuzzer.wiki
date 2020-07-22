@@ -1,7 +1,7 @@
 # `Connection::checkHC12Result`
 
 ## Tasks
-* Showing the provided error message if the AT command on the HC12 wireless transceiver failed.
+* Showing the provided error message if the command on the HC12 wireless transceiver failed.
 
 ## Parameters
 
