@@ -1,4 +1,5 @@
 # `void setup()`
+
 ## Tasks
 * Starting the hardware serial interface
 * Attaching the interrupt to the buzzer button
