@@ -23,11 +23,11 @@ negative.
 
   The cancel option will replace the exit option as long as the timer is running.
 
-* **Switching between options:** Pressing either the previous button or the next button
+* **Switching selection between options:** Pressing either the previous button or the next button
   will switch the selected option, as long as no timer is running, and the buzzer does not
   know if a timer is running on the other buzzer within the same wireless channel.
 
-* **Change the time limit:** Press the confirm button while the time limit option is focused
+* **Change the time limit:** Press the confirm button while the time limit option is selected
   to start editing the first digit of the time limit. To lower the digit press the previous button, 
   to increase the digit press the next button. To confirm the digit and move to the next one,
   press the confirm button. The limit will get applied after you confirmed the last digit, or 
@@ -37,7 +37,7 @@ negative.
   timer is started or stopped, and after you confirmed the last digit and no timer is running on
   the other buzzer.
 
-* **Exit the mode:** Press the confirm button while the exit option is focused. The exit option will
+* **Exit the mode:** Press the confirm button while the exit option is selected. The exit option will
   only be visibly if there is no timer running, or the buzzer does not know if a timer is running on the
   other buzzer within the same wireless channel. If there is only a cancel option, a timer is still 
   running and needs to be stopped before exiting.
