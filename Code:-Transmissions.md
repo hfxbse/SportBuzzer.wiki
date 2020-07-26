@@ -23,7 +23,7 @@
   Count of received ping requests.
 
   * `pingTimeout`\
-  Transmission timeout limit at the time as the last ping request was send.
+  Timeout limit set at the start of the the last ping request.
 
   * `pingStatus`\
   Status of the last ping request.
