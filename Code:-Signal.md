@@ -1,3 +1,3 @@
 # `enum Signal`
 
-Identifier for the signals sent between SportBuzzers
+Identifier for the signals sent between SportBuzzers.
