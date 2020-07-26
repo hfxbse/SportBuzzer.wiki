@@ -17,5 +17,7 @@
   * [`setup`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Connection::setup)
   * [`handlePingSignals`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Connection::handlePingSignals)
   * [`drawConnectionStatus`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Connection::drawConnectionStatus)
+* [`Signal`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Signal)
+* [`TransmissionStatus`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-TransmissionStatus)
 
 
