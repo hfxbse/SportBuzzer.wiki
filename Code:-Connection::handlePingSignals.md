@@ -8,5 +8,5 @@
 #### `transmissions`
 Currently received transmissions. Does not get polled internally.
 
-## Return Value
+## Return value
 Number of pings it responded to.
