@@ -71,7 +71,7 @@
     Count of received time limits. Used to differentiated between time limits.
 
   * `transmittedLimit`\
-    Received time limit from the transmission. Is negative when the limit edited manual.
+    Received time limit from the transmission. Is negative when the limit was changed manually.
     
   * `limitTransmissionStart`\
     Uptime of the SportBuzzer when the time limit transmission started.
