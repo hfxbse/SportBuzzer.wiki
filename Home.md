@@ -1,4 +1,7 @@
 # SportBuzzer
+
+Wireless time measurement with two buzzer buttons, which also work as standalone.
+
 ## Table of contents
 
 [Brief overview and schematics](https://github.com/StuBITtv/SportBuzzer/tree/master#sportbuzzer)
