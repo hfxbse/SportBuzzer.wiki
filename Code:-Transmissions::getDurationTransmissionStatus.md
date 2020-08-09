@@ -1,4 +1,4 @@
 # `Transmissions::getDurationTransmissionStatus`
 
 ## Return value
-Status of the last time transmissions between the SportBuzzers.
+Status of the last duration transmissions between the SportBuzzers.
