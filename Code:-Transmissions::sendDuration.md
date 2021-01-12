@@ -9,4 +9,4 @@
 Duration which should get transmitted.
 
 #### `stopwatch`
-Sets the duration type. If true, the duration is mark as stopwatch duration, else as timer duration.
+Sets the duration type. If true, the duration is marked as stopwatch duration, else as timer duration.
