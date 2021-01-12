@@ -14,7 +14,7 @@
 
 * Related to ping signals
   * `pingStart`\
-  Uptime of the SportBuzzer when the last ping request was send.
+  Uptime of the SportBuzzer when the last ping request was sent.
 
   * `pingResponseTime`\
   Duration before the last ping request finished.
@@ -23,7 +23,7 @@
   Count of received ping requests.
 
   * `pingTimeout`\
-  Timeout limit set at the start of the the last ping request.
+  Timeout limit is set at the start of the last ping request.
 
   * `pingStatus`\
   Status of the last ping request.
@@ -36,7 +36,7 @@
 
 * Related to received cancel signals
   * `receivedCancelCount`\
-    Count of received cancel signals. Used to differentiated between cancel signals.
+    Count of received cancel signals. Used to differentiate between cancel signals.
 
   * `cancelSignal`\
     Last received cancel signal.
@@ -46,10 +46,10 @@
     Status of the last received duration.
 
   * `transmittedDurationBytes`\
-    Currently amount of received bytes from the duration.
+    Current amount of received bytes from the duration.
 
   * `receivedDurationCount`\
-    Count of received durations. Used to differentiated between durations.
+    Count of received durations. Used to differentiate between durations.
 
   * `transmittedDuration`\
     Received duration from the transmission.
@@ -58,17 +58,17 @@
     Uptime of the SportBuzzer when the duration transmission started.
 
   * `timeSignal`\
-    Last signal that indicated the start of the duration transmission.
+    The last signal indicating the start of the duration transmission.
 
 * Related to time limit transmission
    * `limitTransmissionStatus`\
     Status of the last received time limit.
 
   * `transmittedLimitBytes`\
-    Currently amount of received bytes from the time limit.
+    Current amount of received bytes from the time limit.
 
   * `receivedLimitCount`\
-    Count of received time limits. Used to differentiated between time limits.
+    Count of received time limits. Used to differentiate between time limits.
 
   * `transmittedLimit`\
     Received time limit from the transmission. Is negative when the limit was changed manually.
