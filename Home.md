@@ -48,5 +48,10 @@ Wireless time measurement with two buzzer buttons, which also work as a standalo
   * [`sendCancelSignal`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Transmissions::sendCancelSignal)
   * [`getCancelNumber`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Transmissions::getCancelNumber)
   * [`getCancelSignal`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Transmissions::getCancelSignal)
+* [`GUIInput`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-GUIInput)
+  * [`poll`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-GUIInput::poll)
 * `GUITask`
   * [`update`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-GUITask::update)
+  * [`previous`](https://github.com/StuBITtv/SportBuzzer/wiki/GUIInput::previous)
+  * [`next`](https://github.com/StuBITtv/SportBuzzer/wiki/GUIInput::next)
+  * [`confirm`](https://github.com/StuBITtv/SportBuzzer/wiki/GUIInput::confirm)
