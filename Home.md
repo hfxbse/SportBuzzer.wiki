@@ -1,6 +1,6 @@
 # SportBuzzer
 
-Wireless time measurement with two buzzer buttons, which also work as standalone.
+Wireless time measurement with two buzzer buttons, which also work as a standalone.
 
 ## Table of contents
 
@@ -48,3 +48,5 @@ Wireless time measurement with two buzzer buttons, which also work as standalone
   * [`sendCancelSignal`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Transmissions::sendCancelSignal)
   * [`getCancelNumber`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Transmissions::getCancelNumber)
   * [`getCancelSignal`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Transmissions::getCancelSignal)
+* `GUITask`
+  * [`update`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-GUITask::update)
