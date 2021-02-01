@@ -55,3 +55,6 @@ Wireless time measurement with two buzzer buttons, which also work as a standalo
   * [`confirm`](https://github.com/StuBITtv/SportBuzzer/wiki/GUIInput::confirm)
 * `GUITask`
   * [`update`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-GUITask::update)
+* [`Button`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Button)
+  * [`Button` _(Constructor)_](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Button::Button)
+  * [`released`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Button::released)
