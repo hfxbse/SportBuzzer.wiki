@@ -1,9 +1,9 @@
 # `GUIInput`
 
 ## Tasks
-* Sending signals between SportBuzzers.
+* Abstracting hardware implementations of input actions.
 
-* Parsing received signals from the other SportBuzzer.
+* Saving previous polled input states.
 
 ## Members
 * Related to the input action previous.
