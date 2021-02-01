@@ -4,7 +4,7 @@
 
 * Setting up the Arduino pin.
 
-* Initializing the previous button state with the button state on creation.
+* Initializing the previous button state by polling the current button state at creation.
 
 ## Parameters
 
