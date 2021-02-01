@@ -32,4 +32,4 @@ The maximal duration between start and stop of the stopwatch needs to be less th
 
 To make sure everything works as expected **the SportBuzzer should be turned on no more than the 
 maximal expected duration subtracted from 49 days**. A restarted after 48 days should be sufficient 
-for the most cases.
+for most cases.
