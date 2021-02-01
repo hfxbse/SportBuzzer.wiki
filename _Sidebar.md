@@ -44,3 +44,10 @@
   * [`sendCancelSignal`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Transmissions::sendCancelSignal)
   * [`getCancelNumber`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Transmissions::getCancelNumber)
   * [`getCancelSignal`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-Transmissions::getCancelSignal)
+* [`GUIInput`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-GUIInput)
+  * [`poll`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-GUIInput::poll)
+  * [`previous`](https://github.com/StuBITtv/SportBuzzer/wiki/GUIInput::previous)
+  * [`next`](https://github.com/StuBITtv/SportBuzzer/wiki/GUIInput::next)
+  * [`confirm`](https://github.com/StuBITtv/SportBuzzer/wiki/GUIInput::confirm)
+* `GUITask`
+  * [`update`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-GUITask::update)
