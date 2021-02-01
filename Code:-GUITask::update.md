@@ -13,3 +13,6 @@ Uptime of the SportBuzzer when the buzzer was last pressed.
 
 #### `redraw`
 Indicates if the GUI needs to be redrawn.
+
+## Return value
+Pointer to a dynamic allocated GUITask which should run on the next cycle.
