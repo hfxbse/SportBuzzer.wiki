@@ -12,7 +12,7 @@ Wireless time measurement with two buzzer buttons, which also work as a standalo
 * [Timer](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Timer)
 * [Channel selector](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Channel-selector)
 
-### Code *(WORK IN PROGRESS)*
+### Code
 * [`setup`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-setup)
 * [`loop`](https://github.com/StuBITtv/SportBuzzer/wiki/Code:-loop)
 * `Connection`
