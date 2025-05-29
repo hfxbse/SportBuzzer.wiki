@@ -4,7 +4,7 @@ Wireless time measurement with two buzzer buttons, which also work as a standalo
 
 ## Table of contents
 
-[Brief overview and schematics](https://github.com/StuBITtv/SportBuzzer/tree/master#sportbuzzer)
+[Brief overview and schematics](https://github.com/hfxbse/SportBuzzer/blob/E-Paper/README.md)
 
 ### Usage
 * [Menu](https://github.com/StuBITtv/SportBuzzer/wiki/Usage:-Menu)
